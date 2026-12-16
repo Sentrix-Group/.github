@@ -1,0 +1,19 @@
+name: Documentation
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  typography:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - name: Check authored Markdown
+        shell: bash
+        run: |
+          if git grep -n $'\u2014' -- '*.md' ':!CODE_OF_CONDUCT.md' ':!**/LICENSE*' ':!**/NOTICE*' ':!LICENSE*' ':!NOTICE*' ':!vendor/**'; then
+            exit 1
+          else
+            test "$?" -eq 1
+          fi
