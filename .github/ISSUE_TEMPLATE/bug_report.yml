@@ -1,0 +1,24 @@
+name: Bug report
+description: Report behavior you can reproduce.
+body:
+  - type: markdown
+    attributes:
+      value: For suspected vulnerabilities, follow the project's security policy. Remove personal information from samples and logs.
+  - type: input
+    id: environment
+    attributes:
+      label: Affected version and environment
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to reproduce
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Expected and actual results
+    validations:
+      required: true

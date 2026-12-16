@@ -1,0 +1,16 @@
+name: Feature request
+description: Suggest a change that would help you complete a task.
+body:
+  - type: textarea
+    id: task
+    attributes:
+      label: What are you trying to do?
+      description: Describe the task and any workaround you use today.
+    validations:
+      required: true
+  - type: textarea
+    id: behavior
+    attributes:
+      label: What behavior would help?
+    validations:
+      required: true
