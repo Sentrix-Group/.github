@@ -1,9 +1,14 @@
-# Sentrix Group
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sentrix-Group/.github/main/profile/assets/wordmark-dark.svg">
+  <img src="https://raw.githubusercontent.com/Sentrix-Group/.github/main/profile/assets/wordmark.svg" alt="Sentrix Group" width="320">
+</picture>
 
-Sentrix Group is an independent software engineering organization based in Indonesia, operated by PT Sentrix Teknologi Digital. Our focus is open-source infrastructure, developer tools and commercial software. Our current commercial work includes an offline application for working with documents.
+## Software engineering from Indonesia
 
-For open-source work, we favor small, documented interfaces. When reporting performance, we describe the input, resource limits and test environment so others can repeat the measurement. Documentation should show how to use an interface and what happens when an input is invalid or too large.
+Sentrix Group is an independent engineering organization operated by PT Sentrix Teknologi Digital. Our work spans open-source software infrastructure, developer tools and commercial applications, including software for working with documents offline.
 
-Our [community repository](https://github.com/Sentrix-Group/.github) explains how to propose changes and report problems. For security concerns, follow our [private reporting procedure](https://github.com/Sentrix-Group/.github/security/policy).
+In our public projects, we value examples that show both a successful operation and how to handle a failure. Performance claims should include the input, resource limits and environment needed to reproduce a measurement.
 
-Contact hello@sentriscloud.com for community, open-source or business inquiries.
+[Repositories](https://github.com/orgs/Sentrix-Group/repositories) · [Contributing](https://github.com/Sentrix-Group/.github/blob/main/CONTRIBUTING.md) · [Security](https://github.com/Sentrix-Group/.github/security/policy) · [Support](https://github.com/Sentrix-Group/.github/blob/main/SUPPORT.md)
+
+For community and business inquiries, contact hello@sentriscloud.com.

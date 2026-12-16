@@ -7,7 +7,7 @@ body:
   - type: input
     id: environment
     attributes:
-      label: Affected version and environment
+      label: Project, version or commit, and environment
     validations:
       required: true
   - type: textarea
@@ -22,3 +22,8 @@ body:
       label: Expected and actual results
     validations:
       required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Sanitized logs or minimal example
+      description: Remove credentials and personal information before sharing.

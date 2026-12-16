@@ -1,5 +1,10 @@
 # Getting help
 
-For help using a public project, start with its README and examples. If the documented behavior differs from what you see, open a bug report in that repository with the version and steps to reproduce it.
+Start with the project's README and examples. For a usage question the documentation leaves unanswered, contact hello@sentriscloud.com. Include the project, version and task you are trying to complete.
 
-Contact hello@sentriscloud.com for community, open-source or business inquiries. For a suspected vulnerability, follow the [security policy](https://github.com/Sentrix-Group/.github/security/policy) and keep technical details private.
+- **Bug or documentation error.** Search the project's issues, then report the steps and result or link the incorrect passage.
+- **Feature request.** Open an issue in the affected repository describing the task and your current workaround.
+- **Security vulnerability.** Follow the [private reporting procedure](https://github.com/Sentrix-Group/.github/security/policy).
+- **Conduct concern.** Use the contact and procedure in the [code of conduct](https://github.com/Sentrix-Group/.github/blob/main/CODE_OF_CONDUCT.md).
+
+Send business inquiries to hello@sentriscloud.com. For a commercial product, use its support instructions where provided.

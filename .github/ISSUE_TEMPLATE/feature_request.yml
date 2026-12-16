@@ -12,5 +12,4 @@ body:
     id: behavior
     attributes:
       label: What behavior would help?
-    validations:
-      required: true
+      description: If you have a solution in mind, mention alternatives and any effect on existing users.

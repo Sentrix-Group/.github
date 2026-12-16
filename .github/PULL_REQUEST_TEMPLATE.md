@@ -1,6 +1,6 @@
 ## Summary
 
-What changed, and why?
+What changed, and why? Link the related issue if applicable.
 
 ## Verification
 
@@ -8,4 +8,4 @@ Which tests or manual checks did you run?
 
 ## Impact
 
-Describe compatibility changes and any security considerations relevant to this change.
+Note any changes to compatibility, security, dependencies or documentation that reviewers should consider.
