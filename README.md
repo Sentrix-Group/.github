@@ -9,4 +9,4 @@ The [organization profile](profile/README.md) introduces Sentrix Group. This rep
 
 GitHub uses these community files as defaults. A repository can supply its own policy of the same type. If it has any files in its own `.github/ISSUE_TEMPLATE/` directory, its issue templates replace the shared set.
 
-For general inquiries, contact hello@sentriscloud.com.
+For general inquiries, contact hello@sentrixgroup.id.

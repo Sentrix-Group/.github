@@ -6,4 +6,4 @@ Limit testing to data and systems you are authorized to access. Keep credentials
 
 Maintainers use the private report to confirm the affected versions, discuss a fix and coordinate publication with the reporter.
 
-For disclosure coordination, contact hello@sentriscloud.com. Use the private report for technical details.
+For disclosure coordination, contact hello@sentrixgroup.id. Use the private report for technical details.

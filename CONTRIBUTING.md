@@ -8,4 +8,4 @@ Fork the repository if you need a writable copy, clone it and create a branch fo
 
 A maintainer reviews the change, its verification and its compatibility with the project. Review may end with a request for changes or a decision to decline the proposal. Address review comments in the pull request so others can follow the decision. Submit material you have the right to contribute under the repository's license and retain third-party notices.
 
-For questions about contributing, contact hello@sentriscloud.com.
+For questions about contributing, contact hello@sentrixgroup.id.
